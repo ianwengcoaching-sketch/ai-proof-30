@@ -6,7 +6,7 @@ description: 修語氣檔。哪裡寫得不像就講，它改 my-voice.md；或�
 
 全程繁體中文，全形標點，不用破折號。
 
-先找 `my-voice.md`：依序看目前 agent 的資料夾（例如 `Pikachu/voice.md`）、工作區根目錄 `my-voice.md`。找不到就說「還沒有語氣檔，先跑 /my-voice」，停。
+先找 `my-voice.md`：依序看目前 agent 的資料夾（例如 `Pikachu/my-voice.md`）、工作區根目錄 `my-voice.md`。找不到就說「還沒有語氣檔，先跑 /my-voice」，停。
 
 看使用者講什麼，決定走哪一種：
 
