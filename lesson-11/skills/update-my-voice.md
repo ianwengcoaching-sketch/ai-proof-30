@@ -2,7 +2,7 @@
 description: 修語氣檔。哪裡寫得不像就講，它改 my-voice.md；或叫它重讀你最近寫的東西做一次月更。
 ---
 
-# /update-voice：修語氣檔
+# /update-my-voice：修語氣檔
 
 全程繁體中文，全形標點，不用破折號。
 
